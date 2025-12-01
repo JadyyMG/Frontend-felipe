@@ -1,0 +1,142 @@
+/* ======== RESET ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f0f2f5; /* fundo claro mais suave */
+    color: #333;          /* texto principal */
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* ======== HEADER ======== */
+.header {
+    text-align: center;
+    padding: 40px 20px 20px 20px;
+    position: relative; /* necessário para posicionar o botão */
+    background-color: #0077cc; /* azul do cabeçalho no tema claro */
+    color: #fff; /* texto do header */
+    border-radius: 0 0 20px 20px; /* cantos arredondados inferiores */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #e0f0ff; /* subtítulo claro para contraste */
+}
+
+/* ======== CONTAINER ======== */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* ======== CARD ======== */
+.card {
+    background: #ffffff; /* card mais limpo */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* sombra mais suave e moderna */
+    transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12); /* hover sutil nos cards */
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    color: #222; /* título padrão */
+}
+
+/* ======== BOTÃO PRINCIPAL ======== */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #0077cc; /* azul vibrante */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background: #005fa3;
+    transform: translateY(-2px); /* leve animação */
+}
+
+/* ======== FOOTER ======== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: #777;
+}
+
+/* ======== BOTÃO DE TEMA ======== */
+.btn-tema {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 6px 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background-color: #e0e0e0;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-tema:hover {
+    background-color: #d4d4d4;
+    transform: scale(1.1);
+}
+
+/* ======== TEMA ESCURO ======== */
+body.dark {
+    background: #1f1f1f; /* fundo escuro */
+    color: #f5f5f5;      /* texto principal mais claro */
+}
+
+/* cabeçalho tema escuro */
+body.dark .header {
+    background-color: #2c2c2c; /* cabeçalho cinza escuro */
+    color: #ffffff;            /* texto do header */
+}
+
+body.dark .subtitle {
+    color: #d0d0d0; /* subtítulo visível e suave */
+}
+
+body.dark .card {
+    background: #2e2e2e;  /* cards mais claros que o fundo */
+    color: #f5f5f5;       /* texto dentro dos cards */
+}
+
+body.dark .card h2 {
+    color: #ffffff;       /* títulos destacados */
+}
+
+body.dark .btn {
+    background: #0066aa;  /* botão azul vibrante */
+    color: #fff;
+}
+
+body.dark .btn:hover {
+    background: #004d80;  /* hover contrastante */
+}
+
+body.dark .btn-tema {
+    background: #555;     /* botão de tema */
+    color: #fff;
+    font-weight: bold;    /* mais destacado */
+}

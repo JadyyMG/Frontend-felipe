@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Rotinas</title>
+    <link rel="stylesheet" href="rotina.css">
+    <meta name="description" content="Crie, gerencie e acompanhe suas rotinas diárias de forma simples e prática.">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Adicionar Rotinas</h1>
+        <p class="subtitle">Crie e gerencie suas rotinas diárias</p>
+
+        <button id="btnTema" class="btn-tema">🌙</button>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Seção para adicionar nova rotina -->
+        <section class="card">
+            <h2>Nova Rotina</h2>
+            <form id="formRotina" class="input-area" aria-label="Adicionar nova rotina">
+                <input type="text" id="rotinaInput" placeholder="Digite uma rotina..." required>
+                <button type="submit" class="btn" id="addBtn">Adicionar</button>
+            </form>
+        </section>
+
+        <!-- Seção para exibir rotinas -->
+        <section class="card">
+            <h2>Minhas Rotinas</h2>
+            <ul id="listaRotinas" class="lista-rotinas" aria-live="polite"></ul>
+        </section>
+
+        <!-- Botão voltar -->
+        <footer style="text-align: center; margin-top: 20px;">
+            <a href="index.html" class="btn">Voltar</a>
+        </footer>
+
+    </main>
+
+    <!-- Link externo para o JavaScript -->
+    <script src="rotinas.js"></script>
+    
+
+</body>
+</html>
